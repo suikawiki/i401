@@ -3,6 +3,7 @@ AnyEvent~7.17
 AnyEvent::HTTP~2.25
 AnyEvent::HTTPD~0.93
 AnyEvent::IRC::Client
+AnyEvent::Socket
 B::Hooks::EndOfScope~0.28
 Canary::Stability~2013
 Capture::Tiny~0.50
@@ -10,7 +11,7 @@ Carp~1.50
 Class::Data::Inheritable~0.10
 Class::Inspector~1.36
 Class::Singleton~1.6
-Clone~0.52
+Clone~0.53
 Clone::PP~1.09
 DateTime~1.68
 DateTime::Locale~1.47
@@ -32,7 +33,7 @@ Package::Stash~0.40
 Package::Stash::XS~0.32
 Params::ValidationCompiler~0.31
 Path::Tiny~0.150
-Role::Tiny::With~2.002005
+Role::Tiny~2.002005
 Scalar::Util~1.71
 Socket~2.043
 Specio::Library::String~0.53
